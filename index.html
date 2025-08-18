@@ -10,6 +10,7 @@
             flex-direction: column;
             margin: 0;
             min-height: 100vh;
+            height: 1500px;
         }
         .top-box-container{
             width: 100%;
@@ -54,6 +55,7 @@
             text-align: center;
             line-height: 1.5;
             margin-top: auto;
+            overflow: hidden;
         }
         .bottom-box{
             width: 100%;
@@ -61,10 +63,23 @@
             padding: 9px;
             text-align: center;
             line-height: 1.5;
+            box-sizing: border-box;
+        }
+        .back-to-top{
+            cursor: pointer;
+            padding: 10px;
         }
     </style>
 </head>
 <body>
+    <script>
+        function scrollToTop(){
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+    </script>
     <div class="top-box-container">
         <div class="top-box">
             <img src="Amazon_PNG6.png" width="200">
@@ -74,8 +89,10 @@
             </form>
         </div>
     </div>
-    <div class="box-container">
-        <p>Back To Top</p><br>
+    <div class="box-container" >
+        <div class="back-to-top" onclick="scrollToTop()">
+            Back To Top
+        </div>
         <div class="bottom-box">
             <p>
                 Facebook<br>
